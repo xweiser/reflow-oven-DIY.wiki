@@ -2,13 +2,13 @@ Welcome to the reflow-oven-DIY wiki!
 
 ## Starting point 
 
-Source code
+### nextion Display 
 https://github.com/MangyDogUK/ReflowOven
 I Needed A Reflow Oven, so I made one!
 
 With nextion display
 
-Reflow master
+### Reflow master
 https://github.com/UnexpectedMaker/ReflowMaster
 
 https://www.tindie.com/products/seonr/reflow-master/
